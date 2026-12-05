@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit>=1.41.0
+requests
+chromadb
+sentence-transformers
+pymupdf
+python-pptx
